@@ -1,0 +1,38 @@
+# =====================================================================
+# KEAMANAN & PRIVASI (WAJIB UNTUK REPO PUBLIK)
+# Jangan pernah unggah data pribadi, KTP/KTM, tanda tangan, atau API key
+# =====================================================================
+00_Admin_dan_Panduan/identitas_anggota/*
+!00_Admin_dan_Panduan/identitas_anggota/.gitkeep
+00_Admin_dan_Panduan/surat_pernyataan/*
+!00_Admin_dan_Panduan/surat_pernyataan/.gitkeep
+
+.env
+.env.*
+*.pem
+*.key
+secrets/
+credentials.json
+
+# =====================================================================
+# FILE SEMENTARA & SISTEM OPERASI
+# =====================================================================
+~$*
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =====================================================================
+# PROTOTIPE / SOFTWARE (PYTHON, NODE, BUILD)
+# =====================================================================
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+build/
+.vscode/
+.idea/
