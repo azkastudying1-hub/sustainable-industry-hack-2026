@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "dataset_commit": {
+    "EcoSortAI": "84e7030f2e76522dca633434448dd903680eb364",
+    "trashnet": "6fa2b878c6c1b4304b91109070ce0edf9279bb31"
+  },
+  "catatan_keterbatasan": "Foto dataset publik; Kontaminan dari sumber berbeda; koreksi operator disimulasikan selalu benar.",
+  "foto_terpotong_pct": 76.1,
+  "device_benchmark": "Tesla T4",
+  "train_count_fold0": 2221,
+  "test_count_fold0": 547,
+  "accuracy_4class_pct": 93.05,
+  "macro_f1_pct": 92.78,
+  "accuracy_3plastic_pct": 92.19,
+  "pp_misclassified_as_hdpe": 3,
+  "pp_test_total": 116,
+  "cv_5fold_mean_pct": 93.48,
+  "cv_5fold_std_pct": 1.38,
+  "model_size_fp32_mb": 5.93,
+  "model_size_fp16_mb": 3.0,
+  "inference_20img_ms": 9.29,
+  "sim60_ai_correct": 31,
+  "sim60_hitl_correct": 35,
+  "sim60_false_accept_ai": 0,
+  "sim60_false_accept_hitl": 0,
+  "avg_hitl_reviewed_per_batch": 0.98
+}

@@ -1,0 +1,7 @@
+kelas,precision_pct,recall_pct,f1_pct,support
+HDPE,95.5,93.2,94.3,161
+PP,88.9,89.7,89.3,116
+PET,91.1,93.3,92.2,120
+Kontaminan,95.3,95.3,95.3,150
+Akurasi Keseluruhan (4 Kelas),93.05,93.05,93.05,547
+Macro-F1 Rata-rata,92.78,92.78,92.78,547
