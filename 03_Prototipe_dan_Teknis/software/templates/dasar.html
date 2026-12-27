@@ -1,0 +1,17 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block judul %}WastePass-AI{% endblock %}</title>
+<style>
+:root{--tinta:#17251f;--redup:#5b6b63;--garis:#d5ddd8;--alas:#f4f6f3;--hijau:#14613f}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;color:var(--tinta);background:var(--alas)}
+nav{background:var(--hijau);padding:12px 16px;display:flex;gap:18px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none}nav a:first-child{font-weight:700;margin-right:auto}
+main{max-width:860px;margin:0 auto;padding:20px 16px 60px}h1{font-size:1.5rem;margin:.2em 0 .6em}h2{font-size:1.1rem;margin:1.6em 0 .5em}
+.kotak{background:#fff;border:1px solid var(--garis);border-radius:8px;padding:16px;margin-bottom:16px}
+label{display:block;font-weight:600;margin-top:14px}input,select{font:inherit;width:100%;padding:10px;border:1px solid #9aa8a0;border-radius:6px;background:#fff;margin-top:4px}
+button,.tombol{font:inherit;font-weight:600;background:var(--hijau);color:#fff;border:0;border-radius:6px;padding:12px 18px;margin-top:18px;display:inline-block;text-decoration:none;cursor:pointer}
+.gulir{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:8px;border-bottom:1px solid var(--garis);font-variant-numeric:tabular-nums}
+.redup{color:var(--redup);font-size:.9rem}.galat{background:#fdeceb;border:1px solid #d98a84;padding:12px;border-radius:6px}
+.st{font-weight:700;padding:2px 8px;border-radius:4px;background:#e4e8e5;white-space:nowrap}.TERIMA{background:#cfead9;color:#0c4a2d}.CAMPUR{background:#fbe7b8;color:#5f4300}.SORTIR{background:#f8d2ce;color:#7a1b13}
+.item{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:12px}.item img{width:100%;border-radius:6px;display:block}.ragu{outline:3px solid #d99a00}
+.batang{height:12px;background:#e4e8e5;border-radius:3px}.batang i{display:block;height:100%;background:var(--hijau);border-radius:3px}
+.mono{font-family:ui-monospace,monospace;word-break:break-all;font-size:.82rem}@media print{nav,.tanpa-cetak{display:none}body{background:#fff}}
+</style><nav><a href="/">WastePass-AI</a><a href="/baru">Batch baru</a><a href="/laporan">Hasil uji</a></nav><main>{% block isi %}{% endblock %}</main></html>

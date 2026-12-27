@@ -1,0 +1,12 @@
+{
+  "catatan": "HDPE-PP 5: Karaagac, Koch & Archodoulaki (2021), rPE-HD botol, dalam persen BERAT. Batas lain ASUMSI TIM. Aplikasi mengukur persen luas tampak, jadi hubungan luas-berat masih harus diuji.",
+  "minimal_item_sampel": 10,
+  "batas_yakin_ai": 0.60,
+  "batas_kontaminan": 5,
+  "batas_polimer_lain": {
+    "HDPE": {"PP": 5, "PET": 2},
+    "PP":   {"HDPE": 10, "PET": 2},
+    "PET":  {"HDPE": 2, "PP": 2}
+  },
+  "maks_polimer_lain_untuk_dicampur": 30
+}

@@ -1,0 +1,6 @@
+{% extends "dasar.html" %}{% block isi %}<h1>Hasil uji batch</h1>{% if h %}
+<div class="kotak"><table><tr><th>Batch diuji<td>{{r.batch}}</tr><tr><th>Objek dikenali benar<td>{{'%.1f'|format(r.akurasi) if r.akurasi is not none else '-'}}% dari {{r.item}}</tr>
+<tr><th>Keputusan AI sama dengan hasil cek manusia<td>{{r.cocok}} dari {{r.batch}}</tr><tr><th>Rata-rata waktu proses AI<td>{{'%.1f'|format(r.detik)}} detik</tr></table>
+<p class="redup">Waktu ini belum termasuk mengambil dan menyebar sampel. Ukur bagian itu dengan stopwatch.</p><a class="tombol" href="/log.csv">Unduh CSV</a></div>
+<div class="kotak gulir"><table><tr><th>ID<th>Item<th>Benar<th>AI<th>Akhir</tr>{% for x in h %}<tr><td><a href="/paspor/{{x.id}}">{{x.id}}</a><td>{{x.item}}<td>{{x.item_benar}}<td>{{x.keputusan_ai}}<td>{{x.keputusan_akhir}}</tr>{% endfor %}</table></div>
+{% else %}<p>Belum ada batch yang selesai dicek.</p>{% endif %}{% endblock %}

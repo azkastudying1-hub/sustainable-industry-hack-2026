@@ -1,0 +1,9 @@
+{% extends "dasar.html" %}{% block judul %}Paspor {{b.id}}{% endblock %}{% block isi %}<h1>Paspor batch {{b.id}}</h1>
+<div class="kotak"><span class="st {{b.status.split()[0]}}">{{b.status}}</span><p>{{p.keputusan.alasan}}</p>
+{% if p.keputusan.donor %}<a href="/paspor/{{p.keputusan.donor}}">Lihat batch donor {{p.keputusan.donor}}</a>{% endif %}</div>
+<div class="kotak"><table><tr><th>Pemasok<td>{{p.pemasok}}</tr><tr><th>Waktu<td>{{p.waktu}}</tr><tr><th>Berat<td>{{p.berat_kg}} kg</tr><tr><th>Target<td>{{p.target}}</tr><tr><th>Item sampel<td>{{p.jumlah_item}}</tr></table>
+<h2>Komposisi sampel</h2>{% for k,v in p.komposisi.items() %}<div>{{k}} <b>{{'%.1f'|format(v)}}%</b><div class="batang"><i style="width:{{v}}%"></i></div></div>{% endfor %}
+<p class="redup">Persen dihitung dari luas tampak sampel, bukan berat seluruh karung. Batas keputusan belum divalidasi mitra.</p></div>
+<div class="kotak"><img src="data:image/png;base64,{{qr}}" alt="QR paspor {{b.id}}" width="180"><p class="mono">{{url}}</p>
+<p>{{'Catatan utuh, tidak ada perubahan sejak diterbitkan.' if utuh else 'PERINGATAN: ada catatan yang berubah setelah diterbitkan.'}}</p><p class="mono redup">SHA-256 {{b.sidik}}</p>
+<button class="tanpa-cetak" onclick="print()">Cetak label</button></div>{% endblock %}

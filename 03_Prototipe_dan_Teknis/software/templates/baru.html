@@ -1,0 +1,8 @@
+{% extends "dasar.html" %}{% block isi %}<h1>Batch baru</h1>{% if galat %}<p class="galat">{{galat}}</p>{% endif %}
+<form class="kotak" method="post" enctype="multipart/form-data" onsubmit="k.disabled=true;k.textContent='Memeriksa...'">
+<label>Pemasok<input name="pemasok" required maxlength="80" value="{{f.pemasok or ''}}"></label>
+<label>Berat karung (kg), dibaca dari timbangan<input name="berat" inputmode="decimal" required value="{{f.berat or ''}}"></label>
+<label>Polimer target<select name="target">{% for t in target %}<option {{'selected' if f.target==t}}>{{t}}</option>{% endfor %}</select></label>
+<label>Foto sampel di nampan (boleh beberapa)<input type="file" name="foto" accept="image/*" multiple required></label>
+<p class="redup">Ambil sampel acak dari atas, tengah, dan bawah karung. Sebar di alas polos, jangan saling menempel.</p>
+<button id="k">Periksa</button></form>{% endblock %}

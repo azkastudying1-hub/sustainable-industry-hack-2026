@@ -1,0 +1,5 @@
+{% extends "dasar.html" %}{% block isi %}<h1>Cek tebakan AI, batch {{b.id}}</h1>
+<p>{{item|length}} objek ditemukan dalam {{'%.1f'|format(b.detik_ai)}} detik. Betulkan yang salah. Bingkai kuning berarti AI ragu.</p>
+<form method="post"><div class="item">{% for i in item %}<div class="kotak" style="padding:10px;margin:0"><img class="{{'ragu' if i.yakin<batas}}" src="data:image/jpeg;base64,{{i.gambar}}" alt="Objek {{loop.index}}">
+<select name="i{{i.id}}" aria-label="Jenis objek {{loop.index}}">{% for k in kelas %}<option {{'selected' if k==i.ai}}>{{k}}</option>{% endfor %}<option value="BUANG">Bukan objek</option></select>
+<span class="redup">AI: {{i.ai}} {{'%.0f'|format(i.yakin*100)}}%</span></div>{% endfor %}</div><button>Simpan dan terbitkan paspor</button></form>{% endblock %}

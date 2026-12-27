@@ -1,0 +1,6 @@
+{% extends "dasar.html" %}{% block isi %}<h1>Batch di pos timbang</h1>
+{% if not ada_model %}<p class="galat">Model belum dilatih. Isi folder dataset, lalu jalankan <b>python latih.py</b>.</p>{% endif %}
+<p>Buka dari HP di wifi yang sama: <b>{{ alamat }}</b></p><a class="tombol" href="/baru">Periksa batch baru</a>
+<div class="kotak gulir" style="margin-top:18px">{% if baris %}<table><tr><th>ID<th>Pemasok<th>Target<th>Berat<th>Keputusan</tr>
+{% for b in baris %}<tr><td><a href="/paspor/{{b.id}}">{{b.id}}</a><td>{{b.pemasok}}<td>{{b.target}}<td>{{b.berat}} kg<td><span class="st {{b.status.split()[0]}}">{{b.status}}</span></tr>{% endfor %}</table>
+{% else %}Belum ada batch.{% endif %}</div>{% endblock %}
